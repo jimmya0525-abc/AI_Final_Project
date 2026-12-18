@@ -1,0 +1,35 @@
+# Environment & secrets
+.env
+.env.local
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local SQLite database, demo media & user runtime files
+data/
+data/*.db
+data/*.db-journal
+data/*.sqlite
+screenshots/
+*.mp3
+*.wav
+*.mp4
+*.pdf
+履歷範例.pdf
+!tests/fixtures/*.pdf
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
