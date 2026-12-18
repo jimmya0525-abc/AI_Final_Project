@@ -1,5 +1,8 @@
 # 🎯 沉浸式 AI 模擬面試官與履歷健檢
 
+> 🚀 **線上互動體驗連結（公開版）**：https://jimmya0525-abc-ai-final-project-app-kvamtf.streamlit.app/  
+> *(開啟後於左側側邊欄填入你的 Groq API Key 即可立即體驗完整履歷健檢、動態面試與 STAR 評分！)*
+
 本專案為結合 **JD 履歷健檢**、**低延遲語音模擬面試** 與 **STAR 原則量化評分** 的單體 Python Web 應用（Streamlit）。
 
 ---
